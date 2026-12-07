@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms james_webb_spectral_calib_reentrancy_blocked
+#print axioms james_webb_spectral_calib_underpaid_rejected
+#print axioms james_webb_spectral_calib_zero_owner_rejected
+#print axioms james_webb_spectral_calib_mint_preserves_cap
+#print axioms james_webb_spectral_calib_mint_conserves_supply_diff
+end LeanVerify
